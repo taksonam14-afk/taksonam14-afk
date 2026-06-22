@@ -1,368 +1,590 @@
-<div align="center">
-
-<!-- Animated Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Sonam&fontSize=80&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Builder%20%7C%20Researcher%20%7C%20Ancient%20Intelligence%20meets%20Modern%20Tech&descAlignY=60&descSize=18" width="100%" />
-
-<!-- Typing SVG -->
-[
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6BAFFF&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=🏛️+Ancient+Wisdom+%7C+Modern+Systems;📚+Researcher+%7C+Writer+%7C+Builder;🚀+Lachoo+College%2C+Jodhpur+%7C+Rajasthan)
-
-](https://git.io/typing-svg)
-
-<br/>
-
-[
-
-![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)
-
-](https://linkedin.com)
-[
-
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-
-](https://github.com)
-[
-
-![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)
-
-](mailto:your@email.com)
-[
-
-![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)
-
-](https://yourportfolio.com)
-
-<br/>
-
-
-
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=6BAFFF)
-
-
-
-</div>
-
----
-
-## 🧠 About Me
-
-```python
-sonam = {
-    "location"    : "Jodhpur, Rajasthan 🏜️",
-    "college"     : "Lachoo College of Science & Technology",
-    "focus"       : ["Ancient Indian Epistemology", "Self-Directed Research", "Web Development"],
-    "currently"   : "Building Mood Indigo digital fest app + writing The Nalanda Code",
-    "superpower"  : "Connecting 2500-year-old cognitive frameworks to modern systems thinking",
-    "hobbies"     : ["Trekking 🧗", "Basketball 🏀", "Swimming 🏊", "Riding 🏍️", "Entrepreneurship 💡"],
-    "philosophy"  : "Pāṇini taught us to compress infinite complexity into elegant rules.",
-}
-```
-
-I'm a **college student turned independent researcher** working at the intersection of **ancient Indian knowledge systems** and **modern technology**. I've produced structured skill files based on Chanakya's Arthashastra, Pāṇini's Ashtadhyayi, and Aryabhata's Āryabhaṭīya — not as history, but as **operational cognitive frameworks**.
-
----
-
-## 🔭 Current Focus
-
-<table>
-<tr>
-<td width="50%">
-
-**🏛️ The Nalanda Code**
-Narrative non-fiction exploring Śīlabhadra's mind-technology. Targeting 280–320 pages.
-
-</td>
-<td width="50%">
-
-**🎪 Mood Indigo Web App**
-Digital festival platform with Neon Glitch design system.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-**📜 Ancient Intelligence Series**
-Skill files from Chanakya · Pāṇini · Aryabhata · Brahmagupta.
-
-</td>
-<td width="50%">
-
-**🧘 Yogic Sciences Book**
-LaTeX academic book submitted to library.
-
-</td>
-</tr>
-</table>
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Languages
-
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-
-
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-
-
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-
-
-
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-
-
-
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
-
-
-
-
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-
-
-
-### ⚙️ Frameworks & Tools
-
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-
-
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-
-
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-
-
-
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-
-
-### 🤖 AI & Research Tools
-
-
-![Claude](https://img.shields.io/badge/Claude_AI-D97706?style=for-the-badge&logo=anthropic&logoColor=white)
-
-
-
-
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-FF6B6B?style=for-the-badge&logo=openai&logoColor=white)
-
-
-
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🎪 Mood Indigo Digital Fest App
-Full-stack cultural festival platform with custom **Neon Glitch design system**.
-
-**Tech:** React · CSS3 · JavaScript
-
-[
-
-![Repo](https://img.shields.io/badge/View_Repo-100000?style=for-the-badge&logo=github&logoColor=white)
-
-](https://github.com/YOUR_USERNAME/mood-indigo-app)
-
-</td>
-<td width="50%" valign="top">
-
-### 🏛️ Ancient Intelligence Skill Files
-Operational Markdown frameworks from Chanakya · Pāṇini · Aryabhata.
-
-**Tech:** Markdown · Prompt Engineering
-
-[
-
-![Repo](https://img.shields.io/badge/View_Repo-100000?style=for-the-badge&logo=github&logoColor=white)
-
-](https://github.com/YOUR_USERNAME/ancient-intelligence)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📚 The Nalanda Code
-Narrative non-fiction on Śīlabhadra's mind-technology philosophy.
-
-**Tech:** LaTeX · Research · Academic Writing
-
-[
-
-![Repo](https://img.shields.io/badge/View_Repo-100000?style=for-the-badge&logo=github&logoColor=white)
-
-](https://github.com/YOUR_USERNAME/nalanda-code)
-
-</td>
-<td width="50%" valign="top">
-
-### 🧘 Yogic Sciences Book
-~20-page LaTeX academic book via two-pass pdflatex, library submitted.
-
-**Tech:** LaTeX · pdflatex
-
-[
-
-![Repo](https://img.shields.io/badge/View_Repo-100000?style=for-the-badge&logo=github&logoColor=white)
-
-](https://github.com/YOUR_USERNAME/yogic-sciences)
-
-</td>
-</tr>
-</table>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=6BAFFF&icon_color=6BAFFF&text_color=c9d1d9"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6BAFFF&text_color=c9d1d9"/>
-
-</div>
-
-<div align="center">
-
-[
-
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0d1117&stroke=6BAFFF&ring=6BAFFF&fire=FF6B6B&currStreakLabel=6BAFFF)
-
-](https://git.io/streak-stats)
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-[
-
-![trophy](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1)
-
-](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-[
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0d1117&color=6BAFFF&line=6BAFFF&point=FFFFFF&area=true&hide_border=true)
-
-](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-
-## 🧩 What Makes Me Different
-
-```
-┌─────────────────────────────────────────────────────────────────┐
-│  Most students study history.                                   │
-│  I extract operational frameworks from it.                      │
-│                                                                 │
-│  Chanakya  → Strategic decision-making under uncertainty        │
-│  Pāṇini    → Compression intelligence & generative systems      │
-│  Aryabhata → Zero-based thinking & positional logic             │
-│  Nālandā   → Institutional knowledge architecture               │
-└─────────────────────────────────────────────────────────────────┘
-```
-
----
-
-## 🌱 Currently Learning
-
-
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-
-
-
-
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-
-
-
-
-![Advanced Prompting](https://img.shields.io/badge/Advanced_Prompting-FF6B6B?style=for-the-badge&logo=openai&logoColor=white)
-
-
-
----
-
-## ⚡ Fun Facts
-
-- 🏜️ From **Jodhpur** — the Blue City of Rajasthan
-- 🧗 Into adventure sports: trekking, riding, basketball, swimming
-- 📖 I read Bhāskara I's commentary for fun (and catch citation errors in it)
-- 💡 I build **reusable thinking tools**, not just projects
-- 🎯 **Core belief**: Every ancient system solved a real problem. Find it. Extract the tool.
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-Open to: **Research collabs · Open-source · Freelance web · Book partnerships · Startup ideas**
-
-<br/>
-
-[
-
-![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)
-
-](https://linkedin.com)
-[
-
-![Email](https://img.shields.io/badge/Email-Say_Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white)
-
-](mailto:your@email.com)
-[
-
-![GitHub](https://img.shields.io/badge/GitHub-Follow-100000?style=for-the-badge&logo=github&logoColor=white)
-
-](https://github.com)
-
-<br/>
-
-*"The Ashtadhyayi had 4,000 rules to generate infinite Sanskrit. Good systems are always smaller than what they produce."*
-
-</div>
-
----
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" />
-</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>GitHub Profile — Sonam × Rohit</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&family=Inter:wght@300;400;600;700;900&display=swap');
+
+  :root {
+    --bg: #0d0221;
+    --bg2: #0a0118;
+    --purple: #6a0dad;
+    --violet: #A06CD5;
+    --blue: #6BAFFF;
+    --glow: #9b59b6;
+    --text: #c9d1d9;
+    --dim: #8b949e;
+    --card: rgba(106,13,173,0.08);
+    --border: rgba(160,108,213,0.2);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+  }
+
+  #particles {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .wrapper {
+    position: relative;
+    z-index: 1;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px 60px;
+  }
+
+  /* HERO */
+  .hero {
+    text-align: center;
+    padding: 80px 20px 60px;
+  }
+
+  .hero-wave-top {
+    width: 100%;
+    height: 8px;
+    background: linear-gradient(90deg, #0d0221, #6a0dad, #A06CD5, #6BAFFF, #A06CD5, #6a0dad, #0d0221);
+    border-radius: 4px;
+    margin-bottom: 50px;
+    animation: waveShift 4s linear infinite;
+    background-size: 200% 100%;
+  }
+
+  @keyframes waveShift {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 200% 50%; }
+  }
+
+  .hero h1 {
+    font-family: 'Fira Code', monospace;
+    font-size: clamp(2.4rem, 6vw, 4.5rem);
+    font-weight: 700;
+    background: linear-gradient(135deg, #ffffff 0%, #A06CD5 40%, #6BAFFF 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: fadeSlideDown 1s ease both;
+  }
+
+  .hero-sub {
+    margin-top: 14px;
+    font-size: 1rem;
+    color: var(--violet);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    animation: fadeSlideDown 1s 0.2s ease both;
+    opacity: 0;
+  }
+
+  .typing-wrap {
+    margin: 28px auto;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: fadeSlideDown 1s 0.4s ease both;
+    opacity: 0;
+  }
+
+  #typed {
+    font-family: 'Fira Code', monospace;
+    font-size: 1.05rem;
+    color: var(--blue);
+    border-right: 2px solid var(--blue);
+    padding-right: 4px;
+    animation: blink 0.75s step-end infinite;
+    white-space: nowrap;
+  }
+
+  @keyframes blink { 50% { border-color: transparent; } }
+
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 28px;
+    animation: fadeSlideDown 1s 0.6s ease both;
+    opacity: 0;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 16px;
+    border-radius: 6px;
+    font-family: 'Fira Code', monospace;
+    font-size: 0.78rem;
+    font-weight: 600;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--violet);
+    transition: all 0.25s ease;
+  }
+  .badge:hover {
+    background: rgba(106,13,173,0.3);
+    border-color: var(--violet);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(106,13,173,0.35);
+    color: #fff;
+  }
+  .badge .dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--violet);
+    animation: pulse 2s ease-in-out infinite;
+  }
+  @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(0.8)} }
+
+  @keyframes fadeSlideDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* DIVIDER */
+  .divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--purple), var(--violet), var(--blue), var(--violet), var(--purple), transparent);
+    margin: 48px 0;
+    opacity: 0.6;
+  }
+
+  /* SECTION */
+  .section { margin-bottom: 56px; }
+
+  .section-label {
+    font-family: 'Fira Code', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--violet);
+    margin-bottom: 6px;
+    opacity: 0.7;
+  }
+
+  .section-title {
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .section-title::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, var(--border), transparent);
+  }
+
+  /* CODE BLOCK */
+  .code-block {
+    background: #080115;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 28px 32px;
+    font-family: 'Fira Code', monospace;
+    font-size: 0.85rem;
+    line-height: 1.9;
+    position: relative;
+    overflow: hidden;
+  }
+  .code-block::before {
+    content: '● ● ●';
+    position: absolute;
+    top: 12px; left: 20px;
+    color: var(--dim);
+    font-size: 0.7rem;
+    letter-spacing: 4px;
+  }
+  .code-block .line { display: block; }
+  .c-purple { color: #bd93f9; }
+  .c-blue   { color: #6BAFFF; }
+  .c-green  { color: #50fa7b; }
+  .c-yellow { color: #f1fa8c; }
+  .c-orange { color: #ffb86c; }
+  .c-dim    { color: var(--dim); }
+  .c-white  { color: #fff; }
+
+  /* CARDS */
+  .cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+  }
+  @media(max-width: 640px) { .cards { grid-template-columns: 1fr; } }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px 24px;
+    transition: all 0.3s ease;
+  }
+  .card:hover {
+    background: rgba(106,13,173,0.18);
+    border-color: var(--violet);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 32px rgba(106,13,173,0.25);
+  }
+  .card-icon { font-size: 1.6rem; margin-bottom: 10px; }
+  .card h3 { font-size: 0.95rem; font-weight: 700; color: #fff; margin-bottom: 6px; }
+  .card p  { font-size: 0.82rem; color: var(--dim); line-height: 1.6; }
+  .card .tag-row { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag {
+    font-family: 'Fira Code', monospace;
+    font-size: 0.68rem;
+    padding: 3px 10px;
+    border-radius: 4px;
+    background: rgba(160,108,213,0.12);
+    border: 1px solid rgba(160,108,213,0.25);
+    color: var(--violet);
+  }
+
+  /* TECH PILLS */
+  .tech-group { margin-bottom: 22px; }
+  .tech-group-label {
+    font-family: 'Fira Code', monospace;
+    font-size: 0.72rem;
+    color: var(--dim);
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+  }
+  .tech-row { display: flex; flex-wrap: wrap; gap: 9px; }
+  .tech-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-family: 'Fira Code', monospace;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border: 1px solid var(--border);
+    background: rgba(13,2,33,0.8);
+    color: var(--text);
+    transition: all 0.2s ease;
+  }
+  .tech-pill:hover {
+    border-color: var(--violet);
+    color: #fff;
+    background: rgba(106,13,173,0.2);
+    transform: translateY(-2px);
+  }
+
+  /* STATS */
+  .stats-row {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+  @media(max-width:540px){ .stats-row{grid-template-columns:1fr 1fr;} }
+  .stat-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 16px;
+    text-align: center;
+    transition: all 0.3s ease;
+  }
+  .stat-box:hover {
+    border-color: var(--violet);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 24px rgba(106,13,173,0.2);
+  }
+  .stat-num {
+    font-family: 'Fira Code', monospace;
+    font-size: 1.8rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--violet), var(--blue));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    display: block;
+  }
+  .stat-label { font-size: 0.75rem; color: var(--dim); margin-top: 4px; }
+
+  .stats-imgs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+  @media(max-width:560px){ .stats-imgs{grid-template-columns:1fr;} }
+  .stats-imgs img { width: 100%; border-radius: 10px; border: 1px solid var(--border); }
+
+  /* TIMELINE */
+  .timeline { position: relative; padding-left: 28px; }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 8px; top: 0; bottom: 0;
+    width: 2px;
+    background: linear-gradient(180deg, var(--purple), var(--violet), var(--blue));
+  }
+  .tl-item { position: relative; margin-bottom: 24px; }
+  .tl-item::before {
+    content: '';
+    position: absolute;
+    left: -24px; top: 5px;
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: var(--violet);
+    border: 2px solid var(--bg);
+    box-shadow: 0 0 8px var(--violet);
+  }
+  .tl-year { font-family: 'Fira Code', monospace; font-size: 0.72rem; color: var(--violet); letter-spacing: 2px; }
+  .tl-text { font-size: 0.88rem; color: var(--text); margin-top: 3px; line-height: 1.6; }
+
+  /* AI TABLE */
+  .ai-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+  .ai-table th {
+    text-align: left; padding: 10px 16px;
+    background: rgba(106,13,173,0.15);
+    border: 1px solid var(--border);
+    color: var(--violet);
+    font-family: 'Fira Code', monospace;
+    font-size: 0.75rem; letter-spacing: 1px;
+  }
+  .ai-table td {
+    padding: 11px 16px;
+    border: 1px solid rgba(160,108,213,0.1);
+    color: var(--text); vertical-align: top;
+  }
+  .ai-table tr:hover td { background: rgba(106,13,173,0.08); }
+  .ai-table td:first-child { color: #fff; font-weight: 600; }
+
+  /* CONNECT */
+  .connect-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+  .connect-btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 10px 22px; border-radius: 8px;
+    border: 1px solid var(--border); background: var(--card);
+    color: var(--violet); font-family: 'Fira Code', monospace;
+    font-size: 0.82rem; font-weight: 600; text-decoration: none;
+    transition: all 0.25s ease;
+  }
+  .connect-btn:hover {
+    background: rgba(106,13,173,0.3); border-color: var(--violet);
+    color: #fff; transform: translateY(-3px);
+    box-shadow: 0 6px 24px rgba(106,13,173,0.3);
+  }
+
+  /* QUOTE */
+  .quote {
+    text-align: center; padding: 40px 20px;
+    font-family: 'Fira Code', monospace;
+    font-size: 0.95rem; color: var(--dim); font-style: italic;
+  }
+  .quote::before, .quote::after {
+    content: ''; display: block; height: 1px;
+    background: linear-gradient(90deg, transparent, var(--border), transparent);
+    margin: 20px auto; width: 60%;
+  }
+  .quote span { color: var(--violet); }
+
+  /* FOOTER */
+  .footer-wave { text-align: center; padding: 30px 0 10px; }
+  .footer-wave-bar {
+    height: 6px;
+    background: linear-gradient(90deg, #0d0221, #6a0dad, #A06CD5, #6BAFFF, #A06CD5, #6a0dad, #0d0221);
+    background-size: 200% 100%;
+    animation: waveShift 3s linear infinite;
+    border-radius: 3px; margin-bottom: 20px;
+  }
+  .footer-text { font-family: 'Fira Code', monospace; font-size: 0.75rem; color: var(--dim); }
+
+  /* SCROLL REVEAL */
+  .reveal { opacity: 0; transform: translateY(30px); transition: all 0.7s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* GLITCH */
+  .hero h1:hover { animation: glitch 0.4s steps(2) infinite; }
+  @keyframes glitch {
+    0%  { text-shadow: 2px 0 #6BAFFF, -2px 0 #A06CD5; }
+    25% { text-shadow: -3px 0 #6BAFFF, 3px 0 #A06CD5; }
+    50% { text-shadow: 3px 0 #A06CD5, -3px 0 #6BAFFF; }
+    75% { text-shadow: -2px 0 #6BAFFF, 2px 0 #A06CD5; }
+    100%{ text-shadow: 2px 0 #6BAFFF, -2px 0 #A06CD5; }
+  }
+</style>
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+
+<div class="wrapper">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-wave-top"></div>
+    <h1>Sonam &amp; Rohit Sharma</h1>
+    <p class="hero-sub">AI Engineer · Researcher · Builder of Real-World Products</p>
+    <div class="typing-wrap"><span id="typed"></span></div>
+    <div class="badges">
+      <span class="badge"><span class="dot"></span>Open to Internships</span>
+      <span class="badge">🏜️ Jodhpur, Rajasthan</span>
+      <span class="badge">🏛️ Lachoo College</span>
+      <span class="badge">🤖 AI Engineer in the making</span>
+      <span class="badge">📚 Ancient Intelligence × Modern AI</span>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ABOUT -->
+  <div class="section reveal">
+    <div class="section-label">// who I am</div>
+    <div class="section-title">🧠 About Me</div>
+    <div class="code-block" style="padding-top:48px">
+      <span class="line"><span class="c-purple">class</span> <span class="c-blue">Developer</span>:</span>
+      <span class="line">    <span class="c-purple">def</span> <span class="c-green">__init__</span>(self):</span>
+      <span class="line">        self.<span class="c-orange">name</span>       = <span class="c-yellow">"Sonam / Rohit Sharma"</span></span>
+      <span class="line">        self.<span class="c-orange">college</span>    = <span class="c-yellow">"Lachoo College of Science &amp; Technology, Jodhpur"</span></span>
+      <span class="line">        self.<span class="c-orange">mission</span>    = <span class="c-yellow">"Build AI products that solve real problems"</span></span>
+      <span class="line">        self.<span class="c-orange">superpower</span> = <span class="c-yellow">"2500-year-old frameworks → modern systems thinking"</span></span>
+      <span class="line">        self.<span class="c-orange">focus</span>      = [<span class="c-yellow">"Generative AI"</span>, <span class="c-yellow">"RAG Systems"</span>, <span class="c-yellow">"Agentic AI"</span>,</span>
+      <span class="line">                          <span class="c-yellow">"Ancient Intelligence"</span>, <span class="c-yellow">"Full Stack Dev"</span>]</span>
+      <span class="line">        self.<span class="c-orange">hobbies</span>    = [<span class="c-yellow">"Trekking 🧗"</span>, <span class="c-yellow">"Basketball 🏀"</span>, <span class="c-yellow">"Swimming 🏊"</span>,</span>
+      <span class="line">                          <span class="c-yellow">"Riding 🏍️"</span>, <span class="c-yellow">"Entrepreneurship 💡"</span>]</span>
+      <span class="line">    <span class="c-purple">def</span> <span class="c-green">current_status</span>(self):</span>
+      <span class="line">        <span class="c-purple">return</span> <span class="c-yellow">"Shipping AI agents, writing The Nalanda Code &amp; building fest apps 🚀"</span></span>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- CURRENT FOCUS -->
+  <div class="section reveal">
+    <div class="section-label">// active projects</div>
+    <div class="section-title">🔭 Current Focus</div>
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">🏛️</div>
+        <h3>The Nalanda Code</h3>
+        <p>Narrative non-fiction on Śīlabhadra's mind-technology. Grounded in Xuanzang's records. 280–320 pages.</p>
+        <div class="tag-row"><span class="tag">LaTeX</span><span class="tag">Research</span><span class="tag">Academic Writing</span></div>
+      </div>
+      <div class="card">
+        <div class="card-icon">🏥</div>
+        <h3>MediAI OS</h3>
+        <p>RAG-powered multi-agent healthcare OS — CardioShield AI, CareNav AI, Sanjeevani AI &amp; TriageAlert AI.</p>
+        <div class="tag-row"><span class="tag">LangChain</span><span class="tag">RAG</span><span class="tag">Vector DB</span></div>
+      </div>
+      <div class="card">
+        <div class="card-icon">🎪</div>
+        <h3>Mood Indigo Web App</h3>
+        <p>Digital festival platform with custom Neon Glitch design system — brand guidelines &amp; component specs.</p>
+        <div class="tag-row"><span class="tag">React</span><span class="tag">CSS3</span><span class="tag">Design System</span></div>
+      </div>
+      <div class="card">
+        <div class="card-icon">🩺</div>
+        <h3>Sahayak — AIIMS Assistant</h3>
+        <p>Voice-enabled hospital navigation. Hindi + English bilingual. FastAPI backend, text-to-speech.</p>
+        <div class="tag-row"><span class="tag">FastAPI</span><span class="tag">AI APIs</span><span class="tag">Voice UI</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- TECH STACK -->
+  <div class="section reveal">
+    <div class="section-label">// tools I build with</div>
+    <div class="section-title">🛠️ Tech Stack</div>
+    <div class="tech-group">
+      <div class="tech-group-label">languages</div>
+      <div class="tech-row">
+        <span class="tech-pill">🐍 Python</span>
+        <span class="tech-pill">☕ Java</span>
+        <span class="tech-pill">🟨 JavaScript</span>
+        <span class="tech-pill">📄 HTML5</span>
+        <span class="tech-pill">🎨 CSS3</span>
+        <span class="tech-pill">📐 LaTeX</span>
+        <span class="tech-pill">📝 Markdown</span>
+      </div>
+    </div>
+    <div class="tech-group">
+      <div class="tech-group-label">frontend</div>
+      <div class="tech-row">
+        <span class="tech-pill">⚛️ React</span>
+        <span class="tech-pill">⚡ Vite</span>
+        <span class="tech-pill">🌊 Tailwind CSS</span>
+        <span class="tech-pill">🅱️ Bootstrap</span>
+      </div>
+    </div>
+    <div class="tech-group">
+      <div class="tech-group-label">backend</div>
+      <div class="tech-row">
+        <span class="tech-pill">🧪 Flask</span>
+        <span class="tech-pill">🚀 FastAPI</span>
+        <span class="tech-pill">🟩 Node.js</span>
+        <span class="tech-pill">🐳 Docker</span>
+      </div>
+    </div>
+    <div class="tech-group">
+      <div class="tech-group-label">ai &amp; generative ai</div>
+      <div class="tech-row">
+        <span class="tech-pill">🦜 LangChain</span>
+        <span class="tech-pill">🧬 ChromaDB</span>
+        <span class="tech-pill">💎 Google Gemini</span>
+        <span class="tech-pill">⚡ Groq</span>
+        <span class="tech-pill">🦙 Ollama</span>
+        <span class="tech-pill">🔍 RAG</span>
+        <span class="tech-pill">🤖 AI Agents</span>
+        <span class="tech-pill">💬 Prompt Engineering</span>
+        <span class="tech-pill">🧠 Claude AI</span>
+      </div>
+    </div>
+    <div class="tech-group">
+      <div class="tech-group-label">databases &amp; deploy</div>
+      <div class="tech-row">
+        <span class="tech-pill">🔥 Firebase</span>
+        <span class="tech-pill">🗄️ SQLite</span>
+        <span class="tech-pill">🌐 Netlify</span>
+        <span class="tech-pill">🚂 Railway</span>
+        <span class="tech-pill">🎨 Render</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- PROJECTS -->
+  <div class="section reveal">
+    <div class="section-label">// what I've shipped</div>
+    <div class="section-title">🚀 Featured Projects</div>
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">🚗</div>
+        <h3>AutoFixNow</h3>
+        <p>On-demand vehicle breakdown platform — live location, mechanic dashboard, quotation system.</p>
+        <p style="margin-top:8px;color:#A06CD5;font-size:0.78rem">🏆 Pitched at National-Level AI Event</p>
+        <div class="tag-row"><span class="tag">Flask</span><span class="tag">SQLite</span><span class="tag">JS</span><span class="tag">Geocoding</span></div>
+      </div>
+      <div class="card">
+        <div class="card-icon">📖</div>
+        <h3>NovalAura</h3>
+        <p>AI-powered multi-modal storytelling platform. Story listening + reading modes, writer community.</p>
+        <p style="margin-top:8px;color:#6BAFFF;font-size:0.78rem">👥 Built with Simran Kanwar &amp; Sakshi Soni</p>
+        <div class="tag-row"><span class="tag">React</span><span class="tag">Firebase</span><span class="tag">AI APIs</span></div>
+      </div>
+      <div class="card">
+        <div class="card-icon">📜</div>
+        <h3>Ancient Intelligence Files</h3>
+        <p>Operational Markdown skill files — Chanakya · Pāṇini · Aryabhata · Brahmagupta. Primary-source verified.</p>
+        <div class="tag-row"><spa
